@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DPS Kolar - Delhi Public School</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a2e8f1a5b9.js" crossorigin="anonymous"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- Typewriter (optional) -->
+  <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.xSrq-QxMvnFpcPxbB9apPAHaHa?pid=Api&P=0&h=180" alt="DPS Logo" />
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">DPS Kolar</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#academics">Academics</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1 class="animated-text">Welcome to <span>DPS Kolar</span></h1>
+      <p id="motto"></p>
+      <div class="cta">
+        <a href="#admissions" class="btn">Admissions</a>
+        <a href="#about" class="btn ghost">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At our school, we are dedicated to fostering a lifelong love of learning through a blend of quality education and character development. Set in beautiful, green surroundings, our state-of-the-art facilities provide an environment that supports the holistic growth of every student.
+
+Our commitment to excellence shines through in our exceptional academic results, state-of-the-art infrastructure and the impressive achievements of our students in sports, arts, academics etc which have earned us a respected reputation both in the city and the state.
+
+At Delhi Public School Kolar Road Bhopal, we believe that every child has unique talents, and with the right infrastructure, encouragement, and guidance, they can unlock their true potential and thrive. Our state-of-the-art campus, designed to inspire learning and creativity, provides the perfect environment for students to grow and excel. Join us to embark on an enriching academic journey as part of our vibrant, future-ready community.</p>
+    <div class="counters">
+      <div class="counter" data-count="1200">0</div>
+      <p class="counter-label">Students</p>
+      <div class="counter" data-count="80">0</div>
+      <p class="counter-label">Teachers</p>
+      <div class="counter" data-count="20">0</div>
+      <p class="counter-label">Years of Excellence</p>
+    </div>
+  </section>
+
+  <!-- Academics Section -->
+  <section id="academics">
+    <h2>Academics</h2>
+    <div class="academic-levels">
+      <div class="level">Pre-Primary</div>
+      <div class="level">Primary</div>
+      <div class="level">Middle School</div>
+      <div class="level">Senior Secondary</div>
+    </div>
+  </section>
+
+  <!-- Admissions Section -->
+  <section id="admissions">
+    <h2>Admissions</h2>
+    <div class="steps">
+      <div class="step">1. Inquiry</div>
+      <div class="step">2. Form Submission</div>
+      <div class="step">3. Interaction</div>
+      <div class="step">4. Admission</div>
+    </div>
+    <a class="btn" href="form.pdf" download>Download Form</a>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="filters">
+      <button data-filter="all">All</button>
+      <button data-filter="events">Events</button>
+      <button data-filter="campus">Campus</button>
+      <button data-filter="activities">Activities</button>
+    </div>
+<div class="image-grid">
+    <img src="https://dpskolar.org/wp-content/uploads/2024/07/why-dps-kolar-banner-01.webp" alt="Green Campus Walkways" data-category="campus">
+      <img src="https://dpskolar.org/wp-content/uploads/2024/07/Home-Center.webp" alt="DPS Kolar Campus View" data-category="campus">
+    <img src="https://yt3.googleusercontent.com/OnITofhqyeBj1z07DOEP7FGqDxTIcTGENxQfTZgkMMnglQ9yOJTMoOk8dwf8WuRVWn0A6pLu8Q%3Ds900-c-k-c0x00ffffff-no-rj" alt="Green Campus Walkways" data-category="campus">
+    <img src="https://dpskolar.org/wp-content/uploads/2024/10/mission-DPS-kolar.webp" alt="Walkways & Green Spaces" data-category="campus">
+    <!-- Activity images -->
+    <img src="https://dpskolar.org/wp-content/uploads/2024/10/mission-DPS-kolar.webp" alt="Students in Classroom" data-category="activities">
+    <img src="https://dpskolar.org/wp-content/uploads/2024/10/application-DPS-Kolar.webp" alt="Outdoor Learning Activity" data-category="activities">
+    <img src="https://dpskolar.org/wp-content/uploads/2024/07/bus-facilities-side.webp" alt="Bus Facility" data-category="activities">
+    <!-- Event images -->
+  <img src="https://dpskolar.org/wp-content/uploads/2024/07/dps-kolar-birthday-celebration-2023-13.webp" alt="Foundation Day Celebration" data-category="events">
+  <img src="https://dpskolar.org/wp-content/uploads/2024/07/Invettiture-Ceremony-2024-25-12.webp" alt="Christmas Assembly" data-category="events">
+  <img src="https://dpskolar.org/wp-content/uploads/2024/12/Special-Christmas-Prayer-Assembly-at-DPS-Kolar-07.webp" alt="School Festival Performance" data-category="events">
+  <img src="https://dpskolar.org/wp-content/uploads/2024/07/Inter-School-Tech-Fest-Headways-Extra-Quadrata-04.webp" alt="Student Investiture Ceremony" data-category="events">
+</div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Name" required />
+      <input type="email" placeholder="Email" required />
+      <textarea placeholder="Message" required></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+    <div class="map">
+      <!-- Google Maps iframe with dark mode style -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2025 DPS Kolar. All Rights Reserved.</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Chatbot -->
+  <div id="chatbot">
+    <div id="chatHeader">AI Chatbot <span id="chatToggle">-</span></div>
+    <div id="chatBody"></div>
+    <form id="chatForm">
+      <input type="text" placeholder="Ask me anything..." required />
+      <button type="submit"><i class="fas fa-paper-plane"></i></button>
+    </form>
+  </div>
+
+  <!-- Scripts -->
+  <script src="scripts.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+</html>
